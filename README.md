@@ -4,4 +4,4 @@ This repository automatically fetches a random cat using GitHub Actions.
 
 Last updated automatically.
 
-![Random Cat](https://cdn2.thecatapi.com/images/MTY2ODc2Mg.jpg)
+![Random Cat](https://cdn2.thecatapi.com/images/Vcf2l8tKO.jpg)
